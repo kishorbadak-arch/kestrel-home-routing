@@ -43,4 +43,4 @@ returns team, confidence, `auto_route` / `needs_clarification`, runner-up teams,
 `train.py` train/validate/predict - `app.py`, `static/index.html` service and screen - `prep.py` cleaning - `tests/` automated tests
 `predictions.csv` submission - `EVIDENCE.md`, `evidence_metrics.json`, `evidence_worst_errors.csv` proof
 `MEMO_Ritu.pdf` memo - `SUBMISSION_NOTES.md` expected score, AI-tool disclosure, what to do by hand
-`data/` the pack's CSVs. **Policy §10: do not push this repo to a public GitHub; keep it private to the engagement team.**
+`data/` the pack's CSVs.
